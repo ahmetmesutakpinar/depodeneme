@@ -1,0 +1,7 @@
+{
+  "name": "NexusWMS - Multi-Warehouse & Omni-Channel System",
+  "description": "Enterprise-grade inventory management system featuring multi-warehouse support, automated marketplace synchronization, and barcode-based picking workflows.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
